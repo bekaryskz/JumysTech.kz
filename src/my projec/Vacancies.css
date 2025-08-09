@@ -1,0 +1,100 @@
+.vacancies-wrapper {
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    min-height: calc(100vh - 140px);
+    padding: 40px 20px;
+    color: #f1f5f9;
+  }
+  
+  .vacancies-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #38bdf8;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+  
+  .vacancy-card {
+    background: #1e293b;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #334155;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    transition: transform 0.2s ease;
+  }
+  
+  .vacancy-card:hover {
+    transform: scale(1.01);
+  }
+  
+  .vacancy-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: #f1f5f9;
+    margin-bottom: 6px;
+  }
+  
+  .vacancy-company {
+    font-size: 1rem;
+    color: #94a3b8;
+    margin-bottom: 12px;
+  }
+  
+  .vacancy-details {
+    font-size: 0.95rem;
+    color: #cbd5e1;
+    margin-bottom: 10px;
+  }
+  
+  .vacancy-description {
+    margin-bottom: 10px;
+    color: #e2e8f0;
+  }
+  
+  .button {
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: background 0.3s;
+  }
+  
+  .button:hover {
+    background: #0ea5e9;
+  }
+  
+  .response-form {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #334155;
+  }
+  
+  .response-form input {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    background: #0f172a;
+    color: #f1f5f9;
+  }
+  
+  .response-form input:focus {
+    outline: none;
+    border-color: #38bdf8;
+  }
+  
+  .success-message {
+    background-color: rgba(74, 222, 128, 0.1);
+    color: #4ade80;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #22c55e;
+    font-weight: 500;
+    font-size: 14px;
+  }

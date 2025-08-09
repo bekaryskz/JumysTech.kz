@@ -1,0 +1,46 @@
+.site-footer {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+  color: #f1f5f9;
+  padding: 20px 15px;
+  font-size: 0.95rem;
+  margin-top: 40px;
+  border-top: 2px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-content {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-copy span {
+  font-weight: 600;
+  color: #38bdf8; /* акцентный голубой */
+}
+
+.footer-contacts p {
+  margin: 4px 0;
+}
+
+.footer-contacts a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-contacts a:hover {
+  color: #38bdf8;
+}
+
+/* На больших экранах выравниваем в строку */
+@media (min-width: 640px) {
+  .footer-content {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}

@@ -1,0 +1,75 @@
+.postjob-wrapper {
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  min-height: calc(100vh - 140px);
+  padding: 40px 20px;
+  color: #f1f5f9;
+}
+
+.postjob-container {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.postjob-title {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  color: #38bdf8;
+  text-align: center;
+}
+
+.postjob-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.postjob-form input,
+.postjob-form textarea,
+.postjob-form select {
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #f1f5f9;
+  font-size: 1rem;
+  transition: border 0.3s ease;
+}
+
+.postjob-form input:focus,
+.postjob-form textarea:focus,
+.postjob-form select:focus {
+  outline: none;
+  border-color: #38bdf8;
+}
+
+.postjob-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.button {
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: background 0.3s;
+}
+
+.button:hover {
+  background: #0ea5e9;
+}
+
+.success-message {
+  margin-top: 15px;
+  color: #4ade80;
+  font-weight: bold;
+  text-align: center;
+}

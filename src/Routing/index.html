@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>JumysTech.kz — Работа для Junior</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>JumysTech.kz</h1>
+    <p>Работа для начинающих в IT</p>
+  </header>
+
+  <main>
+    <section class="vacancies">
+      <h2>🔥 Актуальные вакансии</h2>
+      <div id="vacancy-list"></div>
+    </section>
+
+    <section class="form-section">
+      <h2>📩 Откликнуться на вакансию</h2>
+      <form id="apply-form">
+        <input type="text" id="name" placeholder="Ваше имя" required />
+        <input type="email" id="email" placeholder="Ваш email" required />
+        <select id="vacancy-select"></select>
+        <button type="submit">Откликнуться</button>
+      </form>
+      <div id="success-message"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 JumysTech.kz — Сделано для джуниоров ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
